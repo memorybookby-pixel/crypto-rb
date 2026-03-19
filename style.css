@@ -1,0 +1,156 @@
+:root {
+    --bg-main: #0b0e11;
+    --bg-card: #181a20;
+    --accent: #f0b90b;
+    --text-main: #eaecef;
+    --text-gray: #848e9c;
+    --border: #2b2f36;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+body { background: var(--bg-main); color: var(--text-main); line-height: 1.6; }
+
+/* ФИКС ОГРОМНЫХ КАРТИНОК И ЛОГОТИПОВ (как BingX на скрине) */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto; /* Всегда по центру */
+}
+
+/* Специальный класс для логотипов в инструкциях (Bybit, OKX и т.д.) */
+.instruction-logo {
+    max-width: 280px; /* Ограничиваем, чтобы не было "на весь экран" */
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+/* ШАПКА И МЕНЮ (СДЕЛАТЬ КОМПАКТНЕЕ) */
+header {
+    background: var(--bg-card);
+    padding: 10px 20px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.2rem;
+    color: var(--accent);
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 12px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-size: 0.8rem;
+    padding: 4px 6px;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background: rgba(255,255,255,0.05);
+}
+
+/* ЗАГОЛОВКИ И КОНТЕНТ (ВЫРАВНИВАНИЕ ПО ЦЕНТРУ) */
+main { max-width: 900px; margin: 30px auto; padding: 0 15px; }
+
+h1 {
+    font-size: 2.2rem;
+    text-align: center; /* Заголовок ВСЕГДА по центру */
+    margin: 40px 0 20px;
+}
+
+h2 {
+    color: var(--accent);
+    text-align: center;
+    margin: 30px 0 15px;
+}
+
+p {
+    text-align: center;
+    color: var(--text-gray);
+    margin-bottom: 15px;
+}
+
+/* ИНФО-БЛОКИ И КАРТОЧКИ (ФИКС БЛОКА BingX) */
+.info-block {
+    background: rgba(14, 203, 129, 0.1);
+    padding: 20px;
+    border-left: 4px solid #0ecb81;
+    border-radius: 8px;
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Центрируем всё внутри блока */
+    text-align: center;
+}
+
+.info-block p {
+    color: var(--text-main);
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.exchange-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* КНОПКИ */
+.btn {
+    display: inline-block;
+    background: #0b1c3c;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: opacity 0.3s;
+    text-align: center;
+    width: auto;
+}
+
+.btn:hover { opacity: 0.9; }
+
+/* МОБИЛЬНАЯ ВЕРСИЯ (iPhone/Android) */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 10px;
+    }
+    
+    nav ul {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr); /* Сетка 3х2 */
+        gap: 6px;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    nav a {
+        background: rgba(255,255,255,0.05);
+        padding: 8px 0;
+        text-align: center;
+    }
+}

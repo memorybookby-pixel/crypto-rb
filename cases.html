@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реальные кейсы | Crypto-RB 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://lf-cdn.coze.com/obj/unpkg/flow-platform/chat-sdk/1.1.0-beta.0/index.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">КРИПТО-RB</div>
+    <nav>
+        <ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="academy.html">Академия</a></li>
+    <li><a href="strategies.html">Стратегии</a></li>
+    <li><a href="legal.html">Налоги в РБ</a></li>
+    <li><a href="security.html">Безопасность</a></li>
+    <li><a href="cases.html">Кейсы</a></li>
+    <li><a href="resources.html">Ресурсы</a></li>
+</ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Практика: Как мы используем разные биржи</h1>
+    <p style="text-align:center; color: var(--text-gray);">Разбор конкретных ситуаций и стратегий для каждой площадки.</p>
+
+    <section class="guide">
+        <h2>1. OKX — Автоматизация и боты</h2>
+        <div class="info-block" style="border-left-color: #fff; background: rgba(255,255,255,0.05);">
+            <p><strong>Задача:</strong> Заработать на колебаниях цены биткоина без участия человека.</p>
+            <p><strong>Решение:</strong> Настройка <b>Spot Grid</b> бота. Бот расставил 60 ордеров в диапазоне $60k-$75k.</p>
+            <p><strong>Результат:</strong> Бот ловит каждое движение в 0.5%, накапливая прибыль в USDT. Идеально для тех, у кого нет времени следить за графиком.</p>
+        </div>
+    </section>
+
+    <section class="guide">
+        <h2>2. Bybit — P2P и Лаунчпады</h2>
+        <div class="info-block" style="border-left-color: #f0b90b;">
+            <p><strong>Задача:</strong> Безопасно купить крипту в Беларуси и участвовать в новых проектах.</p>
+            <p><strong>Решение:</strong> Покупка USDT через P2P-маркет и холд монет MNT для участия в <b>Launchpad</b>.</p>
+            <p><strong>Результат:</strong> Получение новых токенов по минимальной цене. Bybit — самая стабильная база для работы в РБ.</p>
+        </div>
+    </section>
+
+    <section class="guide">
+        <h2>3. BingX — Пассивный доход</h2>
+        <div class="info-block" style="border-left-color: #3b71fe;">
+            <p><strong>Задача:</strong> Торговать в плюс, не имея глубоких знаний в анализе.</p>
+            <p><strong>Решение:</strong> <b>Копитрейдинг</b>. Подписка на трейдера с низким уровнем просадки.</p>
+            <p><strong>Результат:</strong> Сделки открываются автоматически. Главное — правильно выбрать трейдера с долгосрочной историей прибыли.</p>
+        </div>
+    </section>
+
+    <section class="guide">
+        <h2>4. Gate.io — Охота за "Гемами"</h2>
+        <div class="info-block" style="border-left-color: #e02020;">
+            <p><strong>Задача:</strong> Найти монету, которая может вырасти в 10 раз.</p>
+            <p><strong>Решение:</strong> Покупка новых токенов в разделе <b>Startup</b> до их появления на крупных биржах.</p>
+            <p><strong>Результат:</strong> Высокий риск, но и самая высокая доходность. Мы используем Gate.io для поиска редких активов.</p>
+        </div>
+    </section>
+
+    <section class="guide">
+        <h2 style="color: #ff4d4d;">Важный урок: Ошибка сети</h2>
+        <div class="info-block" style="border-left-color: #ff4d4d; background: rgba(255, 77, 77, 0.05);">
+            <p><strong>Ошибка:</strong> Отправка USDT через сеть <b>TRC-20</b> на кошелек <b>ERC-20</b>.</p>
+            <p><strong>Урок:</strong> Всегда проверяйте, чтобы сеть отправления и сеть получения совпадали! Иначе деньги могут "зависнуть" навсегда.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Crypto-RB. Опыт трейдеров для вашего профита.</p>
+</footer>
+
+<script>
+  new CozeWebSDK.WebChat({
+    config: { bot_id: 'ТВОЙ_ID_ИЗ_COZE' },
+    componentProps: { title: 'Crypto-RB Аналитик' },
+  });
+</script>
+
+</body>
+<div id="ai-chat-container">
+    <div id="ai-chat-btn" onclick="toggleChat()" style="position: fixed; bottom: 20px; right: 20px; background: #f0b90b; width: 60px; height: 60px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,0,0,0.5); z-index: 10000; font-size: 30px;">🤖</div>
+
+    <div id="chat-window" style="position: fixed; bottom: 90px; right: 20px; width: 350px; height: 450px; background: #181a20; border: 1px solid #2b2f36; border-radius: 15px; display: none; flex-direction: column; z-index: 10000; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.7); font-family: Arial, sans-serif;">
+        <div style="background: #2b2f36; padding: 15px; color: #f0b90b; font-weight: bold; display: flex; justify-content: space-between; align-items: center;">
+            <span>ИИ-помощник Crypto-RB</span>
+            <span onclick="toggleChat()" style="cursor:pointer; font-size: 24px; color: #fff;">&times;</span>
+        </div>
+        <div id="chat-box" style="flex: 1; padding: 15px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; background: #0b0e11;">
+            <div style="background: #2b2f36; color: #fff; padding: 10px; border-radius: 10px 10px 10px 0; align-self: flex-start; max-width: 80%; font-size: 14px; line-height: 1.4;">
+                Привет! Я твой ИИ-гид. Спроси про **налоги**, **выбор биржи** или **безопасность**.
+            </div>
+        </div>
+        <div style="padding: 10px; border-top: 1px solid #2b2f36; display: flex; background: #181a20; gap: 5px;">
+            <input type="text" id="user-input" placeholder="Ваш вопрос..." style="flex: 1; background: #2b2f36; border: none; color: white; border-radius: 5px; padding: 10px; outline: none;">
+            <button onclick="sendMessage()" style="background: #f0b90b; border: none; color: #000; padding: 10px 15px; border-radius: 5px; cursor: pointer; font-weight: bold;">></button>
+        </div>
+    </div>
+</div>
+
+<script>
+function toggleChat() {
+    const chat = document.getElementById('chat-window');
+    chat.style.display = (chat.style.display === 'none' || chat.style.display === '') ? 'flex' : 'none';
+}
+
+function sendMessage() {
+    const input = document.getElementById('user-input');
+    const box = document.getElementById('chat-box');
+    if (!input.value.trim()) return;
+
+    box.innerHTML += `<div style="background: #f0b90b; color: #000; padding: 10px; border-radius: 10px 10px 0 10px; align-self: flex-end; max-width: 80%; font-size: 14px;">${input.value}</div>`;
+    
+    const text = input.value.toLowerCase();
+    input.value = "";
+    box.scrollTop = box.scrollHeight;
+
+    setTimeout(() => {
+        let msg = "Я учусь! Спроси про **налоги**, **Bybit**, **безопасность** или **как начать**.";
+        
+        if (text.includes("выбрать") || text.includes("биржа")) msg = "Для Беларуси в 2026 году: **Bybit** (лучший P2P), **OKX** (инструменты) или **BingX** (без KYC).";
+        else if (text.includes("налог")) msg = "В РБ налог на крипту для физлиц — **0%** до конца 2025-2026 года по Декрету №8.";
+        else if (text.includes("безопасн")) msg = "Включи **2FA** (Google Authenticator) и никогда не давай никому свою сид-фразу!";
+        else if (text.includes("bybit")) msg = "Bybit работает с картами всех банков РБ через P2P. Нужен паспорт для верификации.";
+        else if (text.includes("как начать")) msg = "Регайся на Bybit, проходи KYC и покупай первый USDT через P2P за белки.";
+
+        box.innerHTML += `<div style="background: #2b2f36; color: #fff; padding: 10px; border-radius: 10px 10px 10px 0; align-self: flex-start; max-width: 80%; font-size: 14px; line-height: 1.4;">${msg}</div>`;
+        box.scrollTop = box.scrollHeight;
+    }, 600);
+}
+
+document.getElementById('user-input').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') sendMessage();
+});
+</script>
+</html>

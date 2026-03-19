@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Центр Безопасности | Crypto-RB 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://lf-cdn.coze.com/obj/unpkg/flow-platform/chat-sdk/1.1.0-beta.0/index.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">КРИПТО-RB</div>
+    <nav>
+       <ul>
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="academy.html">Академия</a></li>
+    <li><a href="strategies.html">Стратегии</a></li>
+    <li><a href="legal.html">Налоги в РБ</a></li>
+    <li><a href="security.html">Безопасность</a></li>
+    <li><a href="cases.html">Кейсы</a></li>
+    <li><a href="resources.html">Ресурсы</a></li>
+</ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Безопасность ваших активов</h1>
+    <p style="text-align:center; color: var(--text-gray);">В мире крипты вы — сам себе банк. И защита этого банка на 100% зависит от вас.</p>
+
+    <div class="info-block" style="border-left-color: #ff4d4d; background: rgba(255, 77, 77, 0.05);">
+        <h3>Золотое правило №1: Seed-фраза</h3>
+        <p>Ваша Seed-фраза (12 или 24 слова) — это единственный ключ к вашим деньгам. 
+        <br><strong>Никогда:</strong> не делайте скриншот, не сохраняйте в заметках, не вводите на подозрительных сайтах.
+        <br><strong>Всегда:</strong> записывайте на бумаге и храните в сейфе или секретном месте.</p>
+    </div><section class="guide">
+        <h2>Как защитить аккаунт на бирже</h2>
+        <div class="exchange-grid">
+            <div class="card" style="text-align:left;">
+                <h4 style="color:var(--accent);">Двухфакторная аутентификация (2FA)</h4>
+                <p>Забудьте про SMS-подтверждение (его можно перехватить через дубликат SIM-карты). Используйте только <strong>Google Authenticator</strong> или аппаратные ключи (Yubikey).</p>
+            </div>
+            <div class="card" style="text-align:left;">
+                <h4 style="color:var(--accent);">Антифишинговый код</h4>
+                <p>Настройте секретное слово в настройках биржи. Оно будет приходить в каждом официальном письме от платформы. Нет кода — письмо от мошенников!</p>
+            </div>
+        </div>
+
+        <div class="info-block">
+            <h4>Белый список адресов (Whitelisting)</h4>
+            <p>Включите эту функцию на <b>Bybit</b> или <b>OKX</b>. Она запрещает вывод средств на новые адреса в течение 24 часов. Это даст вам время заблокировать аккаунт, если его взломают.</p>
+        </div>
+    </section><section class="guide">
+        <h2>Осторожно: Мошенники!</h2>
+        <p>Крипто-индустрия привлекает злоумышленников. Вот основные схемы:</p>
+        <ul>
+            <li><strong>Фейковые техподдержки:</strong> Никто из админов бирж (Bybit, Gate.io) не напишет вам первым в Telegram с предложением "помочь" или "разблокировать счет".</li>
+            <li><strong>Поддельные сайты (Фишинг):</strong> Всегда проверяйте доменное имя. Мошенники создают сайты-клоны, которые выглядят 1 в 1 как оригинал.</li>
+            <li><strong>Скам-токены:</strong> Если вам в кошелек прилетела неизвестная монета на "большую сумму" — не пытайтесь её продать. При попытке аппрува (разрешения) смарт-контракт может списать все ваши настоящие USDT.</li>
+        </ul>
+    </section><section class="guide" style="background: var(--bg-card); padding: 30px; border-radius: 12px;">
+        <h3>Ваш ежедневный чек-лист:</h3>
+        <p>✅ На биржах стоит сложный пароль и Google Auth.</p>
+        <p>✅ Seed-фраза записана на бумаге, а не в iCloud/Google Drive.</p>
+        <p>✅ Вы не переходите по рекламным ссылкам в Google из поиска.</p>
+        <p>✅ Для крипты используется отдельная почта, не привязанная к соцсетям.</p>
+    </section>
+
+    <center style="margin-top:40px;">
+        <p>Столкнулись с чем-то подозрительным?</p>
+        <a href="index.html" class="btn">Вернуться к выбору биржи</a>
+    </center>
+</main>
+
+<footer>
+    <p>© 2026 Crypto-RB. Безопасность превыше всего.</p>
+</footer>
+
+<script>
+  new CozeWebSDK.WebChat({
+    config: { bot_id: 'ТВОЙ_ID_ИЗ_COZE' },
+    componentProps: { title: 'Crypto-RB Security' },
+  });
+</script>
+
+</body>
+<div id="ai-chat-container">
+    <div id="ai-chat-btn" onclick="toggleChat()" style="position: fixed; bottom: 20px; right: 20px; background: #f0b90b; width: 60px; height: 60px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,0,0,0.5); z-index: 10000; font-size: 30px;">🤖</div>
+
+    <div id="chat-window" style="position: fixed; bottom: 90px; right: 20px; width: 350px; height: 450px; background: #181a20; border: 1px solid #2b2f36; border-radius: 15px; display: none; flex-direction: column; z-index: 10000; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.7); font-family: Arial, sans-serif;">
+        <div style="background: #2b2f36; padding: 15px; color: #f0b90b; font-weight: bold; display: flex; justify-content: space-between; align-items: center;">
+            <span>ИИ-помощник Crypto-RB</span>
+            <span onclick="toggleChat()" style="cursor:pointer; font-size: 24px; color: #fff;">&times;</span>
+        </div>
+        <div id="chat-box" style="flex: 1; padding: 15px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; background: #0b0e11;">
+            <div style="background: #2b2f36; color: #fff; padding: 10px; border-radius: 10px 10px 10px 0; align-self: flex-start; max-width: 80%; font-size: 14px; line-height: 1.4;">
+                Привет! Я твой ИИ-гид. Спроси про **налоги**, **выбор биржи** или **безопасность**.
+            </div>
+        </div>
+        <div style="padding: 10px; border-top: 1px solid #2b2f36; display: flex; background: #181a20; gap: 5px;">
+            <input type="text" id="user-input" placeholder="Ваш вопрос..." style="flex: 1; background: #2b2f36; border: none; color: white; border-radius: 5px; padding: 10px; outline: none;">
+            <button onclick="sendMessage()" style="background: #f0b90b; border: none; color: #000; padding: 10px 15px; border-radius: 5px; cursor: pointer; font-weight: bold;">></button>
+        </div>
+    </div>
+</div>
+
+<script>
+function toggleChat() {
+    const chat = document.getElementById('chat-window');
+    chat.style.display = (chat.style.display === 'none' || chat.style.display === '') ? 'flex' : 'none';
+}
+
+function sendMessage() {
+    const input = document.getElementById('user-input');
+    const box = document.getElementById('chat-box');
+    if (!input.value.trim()) return;
+
+    box.innerHTML += `<div style="background: #f0b90b; color: #000; padding: 10px; border-radius: 10px 10px 0 10px; align-self: flex-end; max-width: 80%; font-size: 14px;">${input.value}</div>`;
+    
+    const text = input.value.toLowerCase();
+    input.value = "";
+    box.scrollTop = box.scrollHeight;
+
+    setTimeout(() => {
+        let msg = "Я учусь! Спроси про **налоги**, **Bybit**, **безопасность** или **как начать**.";
+        
+        if (text.includes("выбрать") || text.includes("биржа")) msg = "Для Беларуси в 2026 году: **Bybit** (лучший P2P), **OKX** (инструменты) или **BingX** (без KYC).";
+        else if (text.includes("налог")) msg = "В РБ налог на крипту для физлиц — **0%** до конца 2025-2026 года по Декрету №8.";
+        else if (text.includes("безопасн")) msg = "Включи **2FA** (Google Authenticator) и никогда не давай никому свою сид-фразу!";
+        else if (text.includes("bybit")) msg = "Bybit работает с картами всех банков РБ через P2P. Нужен паспорт для верификации.";
+        else if (text.includes("как начать")) msg = "Регайся на Bybit, проходи KYC и покупай первый USDT через P2P за белки.";
+
+        box.innerHTML += `<div style="background: #2b2f36; color: #fff; padding: 10px; border-radius: 10px 10px 10px 0; align-self: flex-start; max-width: 80%; font-size: 14px; line-height: 1.4;">${msg}</div>`;
+        box.scrollTop = box.scrollHeight;
+    }, 600);
+}
+
+document.getElementById('user-input').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') sendMessage();
+});
+</script>
+</html>

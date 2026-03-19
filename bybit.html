@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Гид по Bybit 2026 | Crypto-RB</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #0b0e11; color: white; font-family: sans-serif; line-height: 1.6; }
+        header { display: flex; justify-content: space-between; align-items: center; background: #181a20; padding: 10px 5%; border-bottom: 1px solid #2b2f36; }
+        .logo { color: #f0b90b; font-weight: bold; font-size: 20px; text-decoration: none; }
+        nav ul { display: flex; list-style: none; gap: 15px; }
+        nav a { text-decoration: none; color: #fff; font-size: 13px; }
+        .ticker { height: 40px; background: #181a20; border-bottom: 1px solid #2b2f36; }
+        .container { max-width: 900px; margin: 40px auto; padding: 0 20px; text-align: left; }
+        .inst-img { max-width: 200px; margin: 20px auto; display: block; }
+        h1, h2 { color: #f0b90b; margin-bottom: 20px; text-align: center; }
+        h2 { text-align: left; border-left: 4px solid #f0b90b; padding-left: 15px; margin-top: 30px; }
+        p { margin-bottom: 15px; color: #d1d4dc; }
+        ul.info-list { margin-left: 20px; margin-bottom: 20px; color: #d1d4dc; }
+        ul.info-list li { margin-bottom: 10px; }
+        .btn { display: block; width: fit-content; background: #f0b90b; color: #000; padding: 15px 30px; border-radius: 8px; text-decoration: none; font-weight: bold; margin: 30px auto; }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">КРИПТО-RB</a>
+       <nav>
+    <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="academy.html">Академия</a></li>
+        <li><a href="strategies.html">Стратегии</a></li>
+        <li><a href="legal.html">Налоги</a></li>
+        <li><a href="security.html">Безопасность</a></li>
+        <li><a href="cases.html">Кейсы</a></li>
+        <li><a href="resources.html">Ресурсы</a></li> </ul>
+</nav>
+    </header>
+    <div class="ticker"><iframe src="https://s.tradingview.com/embed-widget/ticker-tape/?locale=ru#%7B%22symbols%22%3A%5B%7B%22proName%22%3A%22BINANCE%3ABTCUSDT%22%2C%22title%22%3A%22BTC%22%7D%5D%2C%22colorTheme%22%3A%22dark%22%2C%22isTransparent%22%3Atrue%7D" style="width:100%; height:40px;" frameborder="0"></iframe></div>
+    
+    <main class="container">
+        <h1>Bybit: Лучшая биржа для Беларуси в 2026</h1>
+        <img src="img/bybit.png" class="inst-img">
+        
+        <h2>Почему Bybit?</h2>
+        <p>На сегодняшний день Bybit является топ-1 выбором для белорусов благодаря лояльному отношению к региону и отсутствию жестких санкционных ограничений для физических лиц.</p>
+        
+        <h2>Преимущества платформы:</h2>
+        <ul class="info-list">
+            <li><strong>P2P-платформа:</strong> Поддержка карт всех крупнейших банков Беларуси для покупки USDT напрямую за BYN.</li>
+            <li><strong>Единый торговый аккаунт:</strong> Удобное управление спотовой, фьючерсной и маржинальной торговлей с одного счета.</li>
+            <li><strong>Bybit Web3:</strong> Встроенный кошелек для работы с DeFi и NFT прямо из приложения.</li>
+            <li><strong>Копитрейдинг:</strong> Возможность подписываться на сделки топ-трейдеров в автоматическом режиме.</li>
+        </ul>
+
+        <h2>Как начать?</h2>
+        <p>1. Пройдите регистрацию по ссылке ниже.<br>
+           2. Верифицируйте аккаунт (KYC Level 1 занимает 5 минут).<br>
+           3. Настройте 2FA (двухфакторную аутентификацию) для безопасности ваших средств.</p>
+
+        <a href="https://www.bybit.com/invite?ref=VMAPG5" class="btn" target="_blank">Открыть аккаунт и получить бонус $30,000</a>
+    </main>
+</body>
+<div id="ai-chat-container">
+    <div id="ai-chat-btn" onclick="toggleChat()" style="position: fixed; bottom: 20px; right: 20px; background: #f0b90b; width: 60px; height: 60px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,0,0,0.5); z-index: 10000; font-size: 30px;">🤖</div>
+
+    <div id="chat-window" style="position: fixed; bottom: 90px; right: 20px; width: 350px; height: 450px; background: #181a20; border: 1px solid #2b2f36; border-radius: 15px; display: none; flex-direction: column; z-index: 10000; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.7); font-family: Arial, sans-serif;">
+        <div style="background: #2b2f36; padding: 15px; color: #f0b90b; font-weight: bold; display: flex; justify-content: space-between; align-items: center;">
+            <span>ИИ-помощник Crypto-RB</span>
+            <span onclick="toggleChat()" style="cursor:pointer; font-size: 24px; color: #fff;">&times;</span>
+        </div>
+        <div id="chat-box" style="flex: 1; padding: 15px; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; background: #0b0e11;">
+            <div style="background: #2b2f36; color: #fff; padding: 10px; border-radius: 10px 10px 10px 0; align-self: flex-start; max-width: 80%; font-size: 14px; line-height: 1.4;">
+                Привет! Я твой ИИ-гид. Спроси про **налоги**, **выбор биржи** или **безопасность**.
+            </div>
+        </div>
+        <div style="padding: 10px; border-top: 1px solid #2b2f36; display: flex; background: #181a20; gap: 5px;">
+            <input type="text" id="user-input" placeholder="Ваш вопрос..." style="flex: 1; background: #2b2f36; border: none; color: white; border-radius: 5px; padding: 10px; outline: none;">
+            <button onclick="sendMessage()" style="background: #f0b90b; border: none; color: #000; padding: 10px 15px; border-radius: 5px; cursor: pointer; font-weight: bold;">></button>
+        </div>
+    </div>
+</div>
+
+<script>
+function toggleChat() {
+    const chat = document.getElementById('chat-window');
+    chat.style.display = (chat.style.display === 'none' || chat.style.display === '') ? 'flex' : 'none';
+}
+
+function sendMessage() {
+    const input = document.getElementById('user-input');
+    const box = document.getElementById('chat-box');
+    if (!input.value.trim()) return;
+
+    box.innerHTML += `<div style="background: #f0b90b; color: #000; padding: 10px; border-radius: 10px 10px 0 10px; align-self: flex-end; max-width: 80%; font-size: 14px;">${input.value}</div>`;
+    
+    const text = input.value.toLowerCase();
+    input.value = "";
+    box.scrollTop = box.scrollHeight;
+
+    setTimeout(() => {
+        let msg = "Я учусь! Спроси про **налоги**, **Bybit**, **безопасность** или **как начать**.";
+        
+        if (text.includes("выбрать") || text.includes("биржа")) msg = "Для Беларуси в 2026 году: **Bybit** (лучший P2P), **OKX** (инструменты) или **BingX** (без KYC).";
+        else if (text.includes("налог")) msg = "В РБ налог на крипту для физлиц — **0%** до конца 2025-2026 года по Декрету №8.";
+        else if (text.includes("безопасн")) msg = "Включи **2FA** (Google Authenticator) и никогда не давай никому свою сид-фразу!";
+        else if (text.includes("bybit")) msg = "Bybit работает с картами всех банков РБ через P2P. Нужен паспорт для верификации.";
+        else if (text.includes("как начать")) msg = "Регайся на Bybit, проходи KYC и покупай первый USDT через P2P за белки.";
+
+        box.innerHTML += `<div style="background: #2b2f36; color: #fff; padding: 10px; border-radius: 10px 10px 10px 0; align-self: flex-start; max-width: 80%; font-size: 14px; line-height: 1.4;">${msg}</div>`;
+        box.scrollTop = box.scrollHeight;
+    }, 600);
+}
+
+document.getElementById('user-input').addEventListener('keypress', function(e) {
+    if (e.key === 'Enter') sendMessage();
+});
+</script>
+</html>
